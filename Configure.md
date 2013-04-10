@@ -1,4 +1,4 @@
-
+#tdss安装配置
 #添加tdss账号，并创建tdss目录
 useradd tdss
 #编译tdss
